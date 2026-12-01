@@ -1,0 +1,656 @@
+{
+  "version": "0.1",
+  "locale": "zh-Hant-TW",
+  "note": "通用生活溝通詞庫，包含圖卡文字、朗讀句子及圖案說明。成人回應以本人選擇為準。",
+  "quickAccess": [
+    "help",
+    "break",
+    "stop"
+  ],
+  "universalChoices": [
+    "unknown",
+    "none",
+    "decline",
+    "no"
+  ],
+  "exploreNeeds": [
+    {
+      "id": "eat"
+    },
+    {
+      "id": "sleep"
+    },
+    {
+      "id": "toilet"
+    },
+    {
+      "id": "wash-hands"
+    },
+    {
+      "id": "thirsty",
+      "label": "我想喝水"
+    },
+    {
+      "id": "bath"
+    },
+    {
+      "id": "brush-teeth"
+    },
+    {
+      "id": "change-clothes"
+    },
+    {
+      "id": "hungry"
+    },
+    {
+      "id": "quiet",
+      "label": "我想要安靜"
+    },
+    {
+      "id": "break"
+    },
+    {
+      "id": "company",
+      "label": "我想有人陪"
+    },
+    {
+      "id": "slower"
+    },
+    {
+      "id": "help"
+    }
+  ],
+  "exploreFeelings": [
+    {
+      "id": "happy",
+      "label": "開心",
+      "tone": "butter",
+      "reasons": [
+        {
+          "id": "like",
+          "label": "我喜歡這個"
+        },
+        {
+          "id": "play",
+          "label": "我玩到喜歡的遊戲"
+        },
+        {
+          "id": "music",
+          "label": "我聽到喜歡的音樂"
+        },
+        {
+          "id": "finished"
+        }
+      ]
+    },
+    {
+      "id": "sad",
+      "label": "難過",
+      "tone": "lilac",
+      "reasons": [
+        {
+          "id": "cannot"
+        },
+        {
+          "id": "changed",
+          "label": "我的計畫變了"
+        },
+        {
+          "id": "waiting",
+          "label": "我等太久了"
+        },
+        {
+          "id": "company",
+          "label": "我想有人陪"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "label": "生氣",
+      "tone": "berry",
+      "reasons": [
+        {
+          "id": "asked"
+        },
+        {
+          "id": "interrupted"
+        },
+        {
+          "id": "fast",
+          "label": "我覺得太快了"
+        },
+        {
+          "id": "touch",
+          "label": "我不想被碰"
+        }
+      ]
+    },
+    {
+      "id": "unwell",
+      "label": "不舒服",
+      "tone": "mint",
+      "reasons": [
+        {
+          "id": "interrupted"
+        },
+        {
+          "id": "tired"
+        },
+        {
+          "id": "thirsty"
+        },
+        {
+          "id": "bright",
+          "label": "我覺得太亮了"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "core",
+      "label": "常用",
+      "cards": [
+        {
+          "id": "help",
+          "label": "幫幫我",
+          "speechText": "幫幫我",
+          "illustration": "伸手求助的人",
+          "adultResponse": "詢問需要哪種協助",
+          "priority": true
+        },
+        {
+          "id": "break",
+          "label": "我要休息",
+          "speechText": "我要休息",
+          "illustration": "坐在安靜椅子上的人",
+          "adultResponse": "提供安全休息選項",
+          "priority": true
+        },
+        {
+          "id": "stop",
+          "label": "停止／我不要",
+          "speechText": "停止／我不要",
+          "illustration": "張開手掌表示停止",
+          "adultResponse": "暫停非必要要求，了解需求",
+          "priority": true
+        },
+        {
+          "id": "unwell",
+          "label": "我不舒服",
+          "speechText": "我不舒服",
+          "illustration": "皺眉的兔子",
+          "adultResponse": "回應對方的感受，詢問是否想休息或需要幫忙",
+          "priority": true
+        },
+        {
+          "id": "quiet",
+          "label": "安靜一下",
+          "speechText": "安靜一下",
+          "illustration": "安靜空間及小聲符號",
+          "adultResponse": "降低刺激",
+          "priority": true
+        },
+        {
+          "id": "leave",
+          "label": "我想離開",
+          "speechText": "我想離開",
+          "illustration": "人走向門口",
+          "adultResponse": "協助安全暫離",
+          "priority": true
+        },
+        {
+          "id": "yes",
+          "label": "好／可以",
+          "speechText": "好／可以",
+          "illustration": "點頭的人",
+          "adultResponse": "尊重同意，不替本人推論",
+          "priority": false
+        },
+        {
+          "id": "no",
+          "label": "不是這個",
+          "speechText": "不是這個",
+          "illustration": "手指移開錯選圖卡",
+          "adultResponse": "讓本人更正",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "label": "身體",
+      "cards": [
+        {
+          "id": "hungry",
+          "label": "我肚子餓",
+          "speechText": "我肚子餓",
+          "illustration": "肚子與餐盤",
+          "adultResponse": "提供適當食物",
+          "priority": true
+        },
+        {
+          "id": "thirsty",
+          "label": "我口渴",
+          "speechText": "我口渴",
+          "illustration": "水杯",
+          "adultResponse": "提供水",
+          "priority": true
+        },
+        {
+          "id": "tired",
+          "label": "我好累",
+          "speechText": "我好累",
+          "illustration": "疲累的人坐下",
+          "adultResponse": "提供休息",
+          "priority": true
+        },
+        {
+          "id": "toilet",
+          "label": "我要上廁所",
+          "speechText": "我要上廁所",
+          "illustration": "白色馬桶和馬桶水箱",
+          "adultResponse": "提供適合的空間，尊重對方的隱私",
+          "priority": true
+        },
+        {
+          "id": "hot",
+          "label": "我好熱",
+          "speechText": "我好熱",
+          "illustration": "溫度計與汗水",
+          "adultResponse": "調整溫度",
+          "priority": false
+        },
+        {
+          "id": "cold",
+          "label": "我好冷",
+          "speechText": "我好冷",
+          "illustration": "外套與冷的符號",
+          "adultResponse": "提供保暖",
+          "priority": false
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "label": "感官",
+      "cards": [
+        {
+          "id": "loud",
+          "label": "太大聲了",
+          "speechText": "太大聲了",
+          "illustration": "喇叭與聲波",
+          "adultResponse": "降低音量或移至安靜處",
+          "priority": true
+        },
+        {
+          "id": "bright",
+          "label": "太亮了",
+          "speechText": "太亮了",
+          "illustration": "強光照向眼睛",
+          "adultResponse": "調整照明",
+          "priority": false
+        },
+        {
+          "id": "crowded",
+          "label": "人太多了",
+          "speechText": "人太多了",
+          "illustration": "多人擁擠場景",
+          "adultResponse": "提供較空曠位置",
+          "priority": false
+        },
+        {
+          "id": "close",
+          "label": "靠太近了",
+          "speechText": "靠太近了",
+          "illustration": "兩人之間距離很短",
+          "adultResponse": "增加個人空間",
+          "priority": true
+        },
+        {
+          "id": "touch",
+          "label": "不要碰我",
+          "speechText": "不要碰我",
+          "illustration": "手與停止符號",
+          "adultResponse": "停止非必要觸碰",
+          "priority": true
+        },
+        {
+          "id": "smell",
+          "label": "味道不舒服",
+          "speechText": "味道不舒服",
+          "illustration": "鼻子與氣味",
+          "adultResponse": "移開刺激來源",
+          "priority": false
+        }
+      ]
+    },
+    {
+      "id": "emotion",
+      "label": "心情",
+      "cards": [
+        {
+          "id": "happy",
+          "label": "我開心",
+          "speechText": "我開心",
+          "illustration": "放鬆微笑的人",
+          "adultResponse": "接納分享",
+          "priority": true
+        },
+        {
+          "id": "angry",
+          "label": "我生氣",
+          "speechText": "我生氣",
+          "illustration": "皺眉的人",
+          "adultResponse": "承認感受，提供安全選擇",
+          "priority": true
+        },
+        {
+          "id": "sad",
+          "label": "我難過",
+          "speechText": "我難過",
+          "illustration": "流淚的人",
+          "adultResponse": "陪伴並尊重是否想說話",
+          "priority": false
+        },
+        {
+          "id": "scared",
+          "label": "我害怕",
+          "speechText": "我害怕",
+          "illustration": "緊張退後的人",
+          "adultResponse": "提供安全空間",
+          "priority": false
+        },
+        {
+          "id": "nervous",
+          "label": "我緊張",
+          "speechText": "我緊張",
+          "illustration": "握手緊張的人",
+          "adultResponse": "減少壓力",
+          "priority": false
+        },
+        {
+          "id": "annoyed",
+          "label": "我好煩",
+          "speechText": "我好煩",
+          "illustration": "皺眉並想休息的人",
+          "adultResponse": "降低要求，提供休息",
+          "priority": false
+        },
+        {
+          "id": "okay",
+          "label": "我沒事",
+          "speechText": "我沒事",
+          "illustration": "放鬆表情的人",
+          "adultResponse": "尊重回答，不再追問",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "label": "發生什麼事",
+      "cards": [
+        {
+          "id": "fast",
+          "label": "太快了",
+          "speechText": "太快了",
+          "illustration": "快速節奏與跟不上者",
+          "adultResponse": "放慢速度",
+          "priority": true
+        },
+        {
+          "id": "hard",
+          "label": "我不會",
+          "speechText": "我不會",
+          "illustration": "遇到困難的任務",
+          "adultResponse": "提供簡短示範",
+          "priority": true
+        },
+        {
+          "id": "cannot",
+          "label": "我做不到",
+          "speechText": "我做不到",
+          "illustration": "未完成的拼圖或任務",
+          "adultResponse": "降低難度或改用協助",
+          "priority": false
+        },
+        {
+          "id": "asked",
+          "label": "我不想做",
+          "speechText": "我不想做",
+          "illustration": "兔子轉開視線，向任務清單舉手表示先停",
+          "adultResponse": "先尊重拒絕，詢問是否想暫停或換一個選擇",
+          "priority": false
+        },
+        {
+          "id": "interrupted",
+          "label": "我覺得太吵了",
+          "speechText": "我覺得太吵了",
+          "illustration": "兔子摀住耳朵，旁邊有喇叭和聲波",
+          "adultResponse": "先降低音量，或提供比較安靜的位置",
+          "priority": false
+        },
+        {
+          "id": "waiting",
+          "label": "等太久了",
+          "speechText": "等太久了",
+          "illustration": "人等待與時鐘",
+          "adultResponse": "說明時間並提供選擇",
+          "priority": false
+        },
+        {
+          "id": "changed",
+          "label": "事情變了",
+          "speechText": "事情變了",
+          "illustration": "兩個不同的行程圖示",
+          "adultResponse": "說明變動與下一步",
+          "priority": false
+        },
+        {
+          "id": "unsafe",
+          "label": "我不安全",
+          "speechText": "我不安全",
+          "illustration": "人求助與安全符號",
+          "adultResponse": "先陪伴對方，詢問現在需要什麼協助",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "id": "needs",
+      "label": "我需要",
+      "cards": [
+        {
+          "id": "slower",
+          "label": "慢一點",
+          "speechText": "慢一點",
+          "illustration": "慢速節奏符號",
+          "adultResponse": "放慢速度",
+          "priority": true
+        },
+        {
+          "id": "later",
+          "label": "等一下",
+          "speechText": "等一下",
+          "illustration": "暫停符號與時鐘",
+          "adultResponse": "給適當時間",
+          "priority": true
+        },
+        {
+          "id": "alone",
+          "label": "我想自己待一下",
+          "speechText": "我想自己待一下",
+          "illustration": "人坐在安靜空間",
+          "adultResponse": "給空間但維持必要安全監督",
+          "priority": false
+        },
+        {
+          "id": "company",
+          "label": "陪陪我",
+          "speechText": "陪陪我",
+          "illustration": "兩人安靜坐在一起",
+          "adultResponse": "在本人同意下陪伴",
+          "priority": false
+        },
+        {
+          "id": "again",
+          "label": "再說一次",
+          "speechText": "再說一次",
+          "illustration": "說話與重複符號",
+          "adultResponse": "簡短重述",
+          "priority": false
+        },
+        {
+          "id": "show",
+          "label": "做給我看",
+          "speechText": "做給我看",
+          "illustration": "成人示範動作",
+          "adultResponse": "提供示範",
+          "priority": false
+        },
+        {
+          "id": "finished",
+          "label": "我做完了",
+          "speechText": "我做完了",
+          "illustration": "完成的任務",
+          "adultResponse": "確認並尊重結束",
+          "priority": false
+        },
+        {
+          "id": "eat",
+          "label": "我要吃飯",
+          "speechText": "我要吃飯",
+          "illustration": "兔子用湯匙吃碗裡的飯",
+          "adultResponse": "詢問想吃什麼，提供可選擇的餐點",
+          "priority": true
+        },
+        {
+          "id": "sleep",
+          "label": "我要睡覺",
+          "speechText": "我要睡覺",
+          "illustration": "兔子躺在床上，靠著枕頭蓋著被子",
+          "adultResponse": "協助準備合適的睡覺空間",
+          "priority": true
+        },
+        {
+          "id": "wash-hands",
+          "label": "我要洗手",
+          "speechText": "我要洗手",
+          "illustration": "兔子在有流水的洗手台搓洗雙手",
+          "adultResponse": "提供洗手台和肥皂，需要時協助",
+          "priority": true
+        },
+        {
+          "id": "bath",
+          "label": "我要洗澡",
+          "speechText": "我要洗澡",
+          "illustration": "有泡泡的浴缸和淋浴蓮蓬頭",
+          "adultResponse": "詢問需要哪些協助，尊重對方的隱私",
+          "priority": false
+        },
+        {
+          "id": "brush-teeth",
+          "label": "我要刷牙",
+          "speechText": "我要刷牙",
+          "illustration": "牙刷、牙膏和一顆牙齒",
+          "adultResponse": "準備對方熟悉的刷牙用具",
+          "priority": false
+        },
+        {
+          "id": "change-clothes",
+          "label": "我要換衣服",
+          "speechText": "我要換衣服",
+          "illustration": "兔子拿著上衣，旁邊有疊好的衣物",
+          "adultResponse": "提供可以選的衣物和更衣空間",
+          "priority": false
+        }
+      ]
+    },
+    {
+      "id": "likes",
+      "label": "我喜歡",
+      "cards": [
+        {
+          "id": "like",
+          "label": "我喜歡",
+          "speechText": "我喜歡",
+          "illustration": "人指向喜愛物品",
+          "adultResponse": "一起分享",
+          "priority": true
+        },
+        {
+          "id": "dislike",
+          "label": "我不喜歡",
+          "speechText": "我不喜歡",
+          "illustration": "人搖頭表示拒絕",
+          "adultResponse": "尊重偏好",
+          "priority": true
+        },
+        {
+          "id": "play",
+          "label": "我想玩",
+          "speechText": "我想玩",
+          "illustration": "休閒活動用品",
+          "adultResponse": "提供活動選擇",
+          "priority": false
+        },
+        {
+          "id": "music",
+          "label": "我想聽音樂",
+          "speechText": "我想聽音樂",
+          "illustration": "耳機與音符",
+          "adultResponse": "讓本人選擇音量",
+          "priority": false
+        },
+        {
+          "id": "go",
+          "label": "我想出去",
+          "speechText": "我想出去",
+          "illustration": "人走向戶外",
+          "adultResponse": "討論安全可行選項",
+          "priority": false
+        },
+        {
+          "id": "talk",
+          "label": "我想聊天",
+          "speechText": "我想聊天",
+          "illustration": "兩人對話",
+          "adultResponse": "陪伴聊天",
+          "priority": false
+        }
+      ]
+    },
+    {
+      "id": "escape",
+      "label": "其他",
+      "cards": [
+        {
+          "id": "unknown",
+          "label": "我不知道",
+          "speechText": "我不知道",
+          "illustration": "問號與思考表情",
+          "adultResponse": "接受不知道，不強迫回答",
+          "priority": true
+        },
+        {
+          "id": "none",
+          "label": "都不是",
+          "speechText": "都不是",
+          "illustration": "多張卡與否定符號",
+          "adultResponse": "提供其他選項或結束",
+          "priority": true
+        },
+        {
+          "id": "decline",
+          "label": "我不想回答",
+          "speechText": "我不想回答",
+          "illustration": "閉口與停止手勢",
+          "adultResponse": "尊重拒絕",
+          "priority": true
+        }
+      ]
+    }
+  ]
+}

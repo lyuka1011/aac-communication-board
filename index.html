@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff9f4">
+  <meta name="description" content="用圖卡分享我的感受與需要。">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <title>我的感受，我來說</title>
+  <script src="./assets/symbols.js" defer></script>
+  <script src="./modes.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-route="home">
+        <img src="./assets/icon-192.png" alt="" width="44" height="44">
+        <span>我的感受，我來說</span>
+      </a>
+      <nav class="navigation" aria-label="主要功能">
+        <a href="#explore" data-route="explore"><span data-icon="heart"></span>探索</a>
+        <a href="#kitchen" data-route="kitchen"><span data-icon="chef"></span>小遊戲</a>
+      </nav>
+      <a class="settings-link" href="#settings" data-route="settings"><span data-icon="settings"></span>成人指南／設定</a>
+    </div>
+  </header>
+
+  <main class="app-shell" id="main" tabindex="-1">
+    <section id="view-home" class="view" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-text">
+          <h1 id="home-title" tabindex="-1">我的感受，<br>我來說</h1>
+        </div>
+        <img class="hero-art" src="./assets/hero.webp" alt="" width="1080" height="720" fetchpriority="high">
+      </div>
+      <nav class="home-paths" aria-label="選擇溝通方式">
+        <a href="#explore" class="home-path" data-tone="lilac">
+          <span class="home-path-art" data-symbol="explore" aria-hidden="true"></span>
+          <span class="path-text"><strong>探索感受</strong><span>用圖卡說出感受或需要</span></span>
+          <span class="path-mark" data-icon="chevron"></span>
+        </a>
+        <a href="#kitchen" class="home-path" data-tone="berry">
+          <img class="home-path-photo" src="./assets/kitchen/4.webp" alt="" width="768" height="512">
+          <span class="path-text"><strong>甜點小廚房</strong><span>一起做莓果甜點</span></span>
+          <span class="path-mark" data-icon="chevron"></span>
+        </a>
+      </nav>
+    </section>
+
+    <section id="view-explore" class="view" aria-labelledby="board-title" hidden>
+      <div class="page-heading visually-hidden" id="board-page-heading">
+        <div>
+          <div class="board-heading-row">
+            <h1 id="board-title" tabindex="-1">探索我的感受</h1>
+            <button type="button" class="board-speaker" id="board-speak-title" aria-label="朗讀「探索我的感受」"><span data-icon="volume"></span></button>
+          </div>
+          <p id="board-description"></p>
+        </div>
+        <button type="button" class="quiet-button page-option board-outlined" id="board-back" hidden>回到感受</button>
+      </div>
+      <div class="board-surface surface">
+        <p class="inline-status board-voice-status" id="board-voice-status" role="status" hidden></p>
+        <div class="board-overview" id="board-overview">
+          <div class="board-needs-entry">
+            <h2>
+              <button type="button" id="board-needs" class="board-needs-button">
+                <span class="board-needs-art" data-symbol="board" aria-hidden="true"></span>
+                <span>我需要……</span>
+              </button>
+            </h2>
+            <button type="button" class="board-speaker" id="board-speak-need" aria-label="朗讀「我需要」"><span data-icon="volume"></span></button>
+          </div>
+          <section class="board-feeling-section" aria-labelledby="board-feeling-title">
+            <div class="board-heading-row">
+              <h2 id="board-feeling-title">我感覺……</h2>
+              <button type="button" class="board-speaker" id="board-speak-feeling" aria-label="朗讀「我感覺」"><span data-icon="volume"></span></button>
+            </div>
+            <div class="cards-grid" id="board-feelings" role="group" aria-label="感受圖卡"></div>
+          </section>
+          <button type="button" class="quiet-button board-all-button" id="board-all"><span data-icon="grid"></span>看全部圖卡</button>
+        </div>
+        <div class="cards-grid" id="board-need-cards" role="group" aria-label="需要圖卡" hidden></div>
+        <div class="board-reasons" id="board-reasons" hidden>
+          <div class="board-reason-actions">
+            <button type="button" class="quiet-button board-outlined" id="board-skip">只說感受</button>
+          </div>
+          <div class="cards-grid" id="board-reason-cards" role="group" aria-label="可能的原因"></div>
+        </div>
+        <div class="cards-grid" id="cards" role="group" aria-label="全部圖卡" hidden></div>
+        <p class="inline-status" id="cards-status" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section id="view-practice" class="view" aria-labelledby="practice-title" hidden>
+      <div class="page-heading"><div><h1 id="practice-title" tabindex="-1">一起練習</h1></div></div>
+      <div id="practice-content" class="mode-content"></div>
+    </section>
+
+    <section id="view-kitchen" class="view" aria-labelledby="kitchen-title" hidden>
+      <div class="page-heading">
+        <div><h1 id="kitchen-title" tabindex="-1">甜點小廚房</h1><p>說一句話或點圖卡，讓甜點做到下一步。</p></div>
+      </div>
+      <div class="kitchen-layout">
+        <figure class="game-image"><img id="stage-image" src="./assets/kitchen/1.webp" alt="" width="768" height="512"></figure>
+        <section class="game-controls surface" aria-labelledby="step-title">
+          <ol class="progress-steps" id="progress-steps" aria-label="甜點製作進度"></ol>
+          <h2 id="step-title" tabindex="-1"></h2>
+          <p id="step-description"></p>
+          <div id="game-prompt" class="game-prompt">
+            <button type="button" id="advance" class="phrase-button">
+              <span class="phrase-art" id="phrase-art" aria-hidden="true"></span>
+              <span><strong id="phrase-text"></strong><small>說這句，或點圖卡</small></span>
+              <span data-icon="chevron"></span>
+            </button>
+            <div class="practice-controls">
+              <button type="button" class="quiet-button" id="hear-phrase"><span data-icon="volume"></span>聽這句</button>
+              <button type="button" class="quiet-button" id="listen" disabled><span data-icon="mic"></span><span id="listen-label">用語音試試</span></button>
+            </div>
+            <p class="inline-status" id="game-status" role="status"></p>
+          </div>
+          <button type="button" class="primary-button" id="restart" hidden><span data-icon="undo"></span>再做一次</button>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-settings" class="view settings-view" aria-labelledby="settings-title" hidden>
+      <div class="page-heading"><div><h1 id="settings-title" tabindex="-1">成人指南與設定</h1></div></div>
+      <section class="settings-panel surface" aria-labelledby="guide-title">
+        <h2 id="guide-title">照顧者指南</h2>
+        <p>照顧者可以用手機或平板，讓本人點圖卡、指圖、用手勢或說話來表達。</p>
+        <ol class="guide-list caregiver-steps">
+          <li><strong>先熟悉操作</strong><span>自己走一次「探索」和「小遊戲」，挑幾張容易辨認的圖卡。</span></li>
+          <li><strong>平靜時一起學</strong><span>示範怎麼點圖卡，再讓本人自己點或指。也可以一起試試小遊戲。</span></li>
+          <li><strong>日常表達</strong><span>把裝置放到對方能看、能碰的位置。可以點「幫幫我」「我要休息」「停止／我不要」，也可以從「我需要……」找生活圖卡。先回應本人選的內容。</span></li>
+          <li><strong>可以選擇說明原因</strong><span>由本人選感受，再決定要不要補一張原因。可以只說感受，也可以停在任何一步。</span></li>
+        </ol>
+        <details><summary>查看完整照顧者指南</summary><div id="caregiver-content" class="guide-document"></div></details>
+        <details><summary>依圖卡查看成人回應建議</summary><div id="adult-responses" class="guide-document"></div></details>
+        <div class="mode-actions"><a class="quiet-button" href="#practice">日常情境示範</a></div>
+      </section>
+      <section class="settings-panel surface" aria-labelledby="display-title">
+        <h2 id="display-title">圖卡版面</h2>
+        <div class="settings-row"><label for="card-count">情境示範每頁張數</label><select id="card-count"><option value="2">2 張</option><option value="4">4 張</option><option value="6">6 張</option></select></div>
+        <div class="settings-row"><label for="font-size">圖卡文字</label><select id="font-size"><option value="normal">一般</option><option value="large">大字</option></select></div>
+        <div class="settings-row"><label for="theme">插畫主題色</label><select id="theme"><option value="strawberry">草莓奶油</option><option value="blueberry">藍莓優格</option></select></div>
+        <label class="settings-row" for="voice-enabled"><span><strong>開啟圖卡朗讀</strong><small>開啟後，可用「朗讀」念出選好的圖卡。</small></span><input type="checkbox" id="voice-enabled" role="switch"></label>
+        <div class="mode-actions">
+          <button type="button" class="quiet-button" id="reset-settings"><span data-icon="undo"></span>還原設定</button>
+          <button type="button" class="primary-button" id="print-cards"><span data-icon="print"></span>列印常用圖卡</button>
+        </div>
+        <p class="inline-status" id="settings-status" role="status" hidden></p>
+      </section>
+      <section class="settings-panel surface" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">本機資料</h2>
+        <p>這個瀏覽器保存圖卡張數、字級、主題色及朗讀開關。圖卡選擇只在當次開啟期間使用。共用裝置用完後，可以按「清除」。</p>
+      </section>
+    </section>
+    <noscript><p>請開啟瀏覽器的 JavaScript，以使用溝通圖卡。</p></noscript>
+  </main>
+
+  <section class="message-dock" id="message-dock" aria-labelledby="message-title" hidden>
+    <div class="message-inner">
+      <div class="message-head">
+        <h2 id="message-title">我想表達</h2>
+        <div class="message-actions">
+          <button type="button" class="quiet-button" id="undo"><span data-icon="undo"></span>退一步</button>
+          <button type="button" class="quiet-button" id="clear"><span data-icon="close"></span>清除</button>
+          <button type="button" class="primary-button" id="speak" hidden><span data-icon="volume"></span>朗讀</button>
+        </div>
+      </div>
+      <div id="message-tray" class="message-tray"></div>
+      <p class="inline-status" id="board-status" role="status" hidden></p>
+    </div>
+  </section>
+  <aside class="quick-bar" aria-label="快速表達">
+    <div class="quick-inner">
+      <span class="quick-title"><span data-icon="bolt"></span>快速表達</span>
+      <div id="quick-cards" class="quick-cards"></div>
+    </div>
+  </aside>
+  <section id="print-sheet" aria-label="可列印常用圖卡">
+    <h1>我的感受，我來說</h1>
+    <h2>常用圖卡</h2>
+    <div id="print-grid"></div>
+  </section>
+</body>
+</html>
